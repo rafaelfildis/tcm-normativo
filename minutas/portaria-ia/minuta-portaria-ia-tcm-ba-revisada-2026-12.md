@@ -726,7 +726,7 @@ Parágrafo único. As referências à DTI constantes desta Portaria consideram-s
 
 Gabinete da Presidência do Tribunal de Contas dos Municípios do Estado da Bahia, em \[PREENCHER\] de \[PREENCHER\] de 2026.
 
-**Cons. FRANCISCO DE SOUZA ANDRADE NETTO**
+**Cons. NELSON VICENTE PORTELA PELLEGRINO**
 
 Presidente do TCM/BA
 

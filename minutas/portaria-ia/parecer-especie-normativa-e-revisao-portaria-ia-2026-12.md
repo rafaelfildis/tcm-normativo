@@ -68,7 +68,7 @@ O levantamento da Rede STI/ATRICON confirma a mesma lógica: os Tribunais que ab
 
 A espécie correta é a PORTARIA, com fundamento no art. 17 da Lei Complementar Estadual nº 6/1991 e no art. 41, incisos XXII, XXIII, XXIV e XLI, e § 1º, inciso II, combinado com o § 3º, do Regimento Interno. A minuta acertou na escolha da espécie; recomenda-se apenas reforçar o preâmbulo com a remissão ao art. 17 da LC nº 6/1991, ao inciso XXIV e ao § 3º do art. 41, que é o dispositivo que define a Portaria como instrumento dirigido aos servidores.
 
-Questão conexa diz respeito à autoridade signatária. A Portaria nº 08/2026 foi subscrita pelo Vice-Presidente “com poderes conferidos pela Portaria TCM nº 005/2026”. Ocorre que a delegação da Portaria nº 005/2026 (art. 1º, I a X) abrange licitações, contratos, despesas, supervisão de unidades e atos de expediente, mas não a competência normativa do art. 41, XXII. Para afastar qualquer questionamento de vício de competência, a Portaria da Política de IA deve ser assinada pelo próprio Presidente, ou a delegação deve ser previamente ampliada de forma expressa.
+Questão conexa diz respeito à autoridade signatária. A competência para expedir a Portaria é do Presidente (art. 41, XXII, do RI), e a minuta foi preparada para assinatura do atual Presidente, Conselheiro Nelson Vicente Portela Pellegrino. Registre-se que a Portaria nº 005/2026, que delegou competências administrativas ao Vice-Presidente, não abrange a competência normativa do art. 41, XXII; assim, caso o ato venha a ser subscrito por autoridade diversa do Presidente, por substituição ou delegação, será necessário invocar expressamente a substituição regimental ou delegação específica que abranja a edição de normas.
 
 **III – DO ALCANCE SUBJETIVO: EXCLUSÃO DOS CONSELHEIROS SUBSTITUTOS E DO MINISTÉRIO PÚBLICO DE CONTAS**
 
@@ -195,7 +195,7 @@ Diante do exposto, opina-se:
 >
 > d\) pela aprovação da minuta com as alterações consolidadas no texto revisado que acompanha este parecer, em especial a classificação de riscos, as vedações, a responsabilização e a regra de transição da capacitação;
 >
-> e\) pela assinatura do ato pelo próprio Presidente, ou pela ampliação expressa e prévia da delegação da Portaria nº 005/2026, caso se pretenda a assinatura pelo Vice-Presidente;
+> e\) pela assinatura do ato pelo Presidente do Tribunal, Conselheiro Nelson Vicente Portela Pellegrino, no exercício da competência do art. 41, XXII, do Regimento Interno;
 >
 > f\) pelo encaminhamento à Assessoria Jurídica – AJU, para manifestação prévia à assinatura, e pela ciência ao Comitê de Segurança da Informação e Privacidade e ao Encarregado de Dados.
 
