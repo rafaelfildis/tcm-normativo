@@ -32,3 +32,7 @@ Nomes dos arquivos: `AAAA-MM-DD_Tipo-Numero_titulo-curto.ext`. Quando o site nã
 | **Total** | | **1025** | **1018** | **6** |
 
 Tamanho dos arquivos baixados: 376.0 MB.
+
+## Modelos de documentos
+
+A pasta [`modelos/`](modelos/README.md) reúne documentos de referência (resoluções, portarias, regimentos, ofícios, termos de cooperação, convênio e instruções normativas da SESAB) copiados do Google Drive, cada um com versão `.md` do texto, para servir de parâmetro na criação de novos documentos.
