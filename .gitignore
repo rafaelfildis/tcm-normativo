@@ -1,0 +1,7 @@
+*.zip
+*.tmp
+*.part
+*.crdownload
+Thumbs.db
+desktop.ini
+.DS_Store
