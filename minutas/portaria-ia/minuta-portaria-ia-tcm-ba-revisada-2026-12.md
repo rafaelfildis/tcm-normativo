@@ -126,7 +126,7 @@ O PRESIDENTE DO TRIBUNAL DE CONTAS DOS MUNICÍPIOS DO ESTADO DA BAHIA, no uso da
 >
 > IX – ferramenta externa de IA: solução de IA disponível na rede mundial de computadores que não tenha sido desenvolvida, contratada ou habilitada pelo Tribunal;
 >
-> X – agente de IA: solução de IA dotada de capacidade de planejar e executar, com algum grau de autonomia, ações em sistemas, contas, arquivos ou serviços, tais como enviar mensagens, alterar registros, executar códigos ou acessar recursos computacionais;
+> X – agente de IA: solução de IA que, a partir de instruções em linguagem natural ou de objetivos definidos pelo usuário, é capaz de planejar, decidir e executar sequências de ações em sistemas, serviços ou dados sem exigir confirmação humana para cada ação individual, tais como acessar e enviar mensagens eletrônicas, ler, criar ou alterar arquivos e registros, interagir com interfaces de programação (APIs) e serviços web, executar códigos e navegar em páginas e sistemas;
 >
 > XI – informação sigilosa: informação protegida por sigilo legal ou classificada nos termos da LAI e da Portaria TCM nº 07/2026, incluídos os dados e as informações obtidos em decorrência das fiscalizações, de que trata o art. 271, § 3º, do Regimento Interno, as denúncias sob tratamento sigiloso, nos termos do art. 285 do Regimento Interno, os papéis de trabalho de fiscalizações em curso e as minutas de votos, decisões e pareceres ainda não deliberados ou publicados;
 >
@@ -204,7 +204,7 @@ O PRESIDENTE DO TRIBUNAL DE CONTAS DOS MUNICÍPIOS DO ESTADO DA BAHIA, no uso da
 
 > I – dependerão de avaliação de impacto algorítmico prévia à sua entrada em produção, na forma do art. 18;
 >
-> II – serão submetidas a auditoria e a monitoramento contínuos, na forma do protocolo de que trata o art. 38;
+> II – serão submetidas a auditoria e a monitoramento contínuos, na forma do protocolo de que trata o art. 41;
 >
 > III – não poderão ser executadas por meio de ferramentas externas de IA.
 
@@ -226,7 +226,7 @@ O PRESIDENTE DO TRIBUNAL DE CONTAS DOS MUNICÍPIOS DO ESTADO DA BAHIA, no uso da
 
 > I – pelo Presidente do Tribunal, a quem compete aprovar as normas complementares a esta Portaria e decidir as matérias que lhe forem submetidas pelo CGD;
 >
-> II – pelo Comitê de Governança Digital – CGD, a ser instituído por portaria do Presidente, nos termos do art. 41, incisos XXIII e XLI, do Regimento Interno, observado o art. 47 desta Portaria;
+> II – pelo Comitê de Governança Digital – CGD, a ser instituído por portaria do Presidente, nos termos do art. 41, incisos XXIII e XLI, do Regimento Interno, observado o art. 50 desta Portaria;
 >
 > III – pela DTI;
 >
@@ -240,11 +240,11 @@ Parágrafo único. O Presidente poderá constituir grupo técnico de inteligênc
 >
 > II – analisar as avaliações de impacto algorítmico e os relatórios de auditoria e de monitoramento;
 >
-> III – propor ao CGD o protocolo de auditoria e de monitoramento de que trata o art. 38;
+> III – propor ao CGD o protocolo de auditoria e de monitoramento de que trata o art. 41;
 >
 > IV – acompanhar os eventos adversos e as medidas corretivas adotadas;
 >
-> V – elaborar a proposta do relatório anual de que trata o art. 41;
+> V – elaborar a proposta do relatório anual de que trata o art. 44;
 >
 > VI – colaborar com a DTI na elaboração e na atualização do manual de que trata o art. 22.
 
@@ -268,7 +268,7 @@ Parágrafo único. Enquanto não constituído o grupo técnico, as competências
 >
 > VIII – elaborar e propor normas, padrões e procedimentos complementares a esta Portaria;
 >
-> IX – instruir tecnicamente as contratações de soluções de IA, nos termos do art. 23;
+> IX – instruir tecnicamente as contratações de soluções de IA, nos termos do art. 26;
 >
 > X – prestar apoio técnico e administrativo ao CGD e ao grupo técnico de inteligência artificial.
 
@@ -286,7 +286,7 @@ Parágrafo único. Enquanto não constituído o grupo técnico, as competências
 >
 > VI – comunicar à DTI, imediatamente, os eventos adversos de que tiver conhecimento;
 >
-> VII – prestar as informações necessárias à prestação de contas de que trata o art. 37.
+> VII – prestar as informações necessárias à prestação de contas de que trata o art. 40.
 
 **Art. 15.** Atuarão em articulação com a DTI e com as unidades gestoras:
 
@@ -348,6 +348,10 @@ Parágrafo único. Enquanto não constituído o grupo técnico, as competências
 
 **DO USO DE INTELIGÊNCIA ARTIFICIAL GENERATIVA**
 
+**Seção I**
+
+**Das Disposições Gerais**
+
 **Art. 19.** Os usuários internos poderão utilizar soluções de IA generativa, inclusive LLMs, como ferramentas de apoio à gestão, à instrução processual, às fiscalizações e à elaboração de documentos, observados a Política de Segurança da Informação e Privacidade – PSI, atualizada pelo Ato nº 353/2025, e o disposto nesta Portaria.
 
 § 1º O uso de que trata o caput ocorrerá preferencialmente por meio de ferramentas corporativas de IA.
@@ -356,7 +360,7 @@ Parágrafo único. Enquanto não constituído o grupo técnico, as competências
 
 **Art. 20.** O uso de soluções de IA generativa nas atividades do Tribunal observará as seguintes condições:
 
-> I – realização prévia, pelo usuário, de capacitação sobre boas práticas, limitações, riscos e uso ético, responsável e eficiente dessas soluções, na forma do art. 42, observado o art. 46;
+> I – realização prévia, pelo usuário, de capacitação sobre boas práticas, limitações, riscos e uso ético, responsável e eficiente dessas soluções, na forma do art. 45, observado o art. 49;
 >
 > II – utilização em caráter auxiliar e complementar, vedado o seu emprego como instrumento autônomo de decisão;
 >
@@ -370,7 +374,7 @@ Parágrafo único. Enquanto não constituído o grupo técnico, as competências
 >
 > VII – instalação, nos equipamentos do Tribunal, apenas de aplicativos, extensões ou complementos de IA homologados e disponibilizados pela DTI, nos termos do art. 32 do Ato nº 353/2025;
 >
-> VIII – vedação de utilização de agentes de IA com permissão para executar ações em sistemas, contas, arquivos ou serviços do Tribunal sem prévia homologação da DTI;
+> VIII – observância das regras sobre agentes de IA previstas nos arts. 23 a 25;
 >
 > IX – vedação de geração de imagens, áudios ou vídeos que simulem a aparência ou a voz de pessoas reais, ou que utilizem a identidade visual do Tribunal, sem autorização da unidade responsável pela comunicação institucional;
 >
@@ -404,11 +408,65 @@ Parágrafo único. As informações de que trata o inciso II do caput serão rev
 
 Parágrafo único. O manual será atualizado periodicamente, em razão da evolução das tecnologias e das experiências de uso no Tribunal.
 
+**Seção II**
+
+**Dos Agentes de IA**
+
+**Art. 23.** O uso de agentes de IA observará, além das demais disposições desta Portaria, as regras desta Seção, que integram, no que couber, a Política de Segurança da Informação e Privacidade do Tribunal (Ato nº 353/2025).
+
+§ 1º Não se consideram agentes de IA, para os fins desta Seção:
+
+> I – as automações que seguem regras e fluxos fixos, como scripts, macros e rotinas de integração, desde que não envolvam decisão autônoma baseada em modelo de IA;
+>
+> II – as ferramentas de IA exclusivamente conversacionais, que apenas geram texto, imagem ou código em resposta a comandos do usuário, sem capacidade de executar ações em sistemas ou serviços.
+
+§ 2º As ferramentas de IA predominantemente conversacionais que disponham de módulos, extensões ou conectores capazes de executar ações em sistemas ou serviços submetem-se a esta Seção sempre que tais recursos estiverem habilitados.
+
+§ 3º A DTI manterá e divulgará internamente relação exemplificativa das ferramentas enquadradas como agentes de IA e lista positiva das ferramentas, dos conectores e das integrações homologados, revista no mínimo semestralmente.
+
+**Art. 24.** É vedado ao usuário interno:
+
+> I – instalar, ativar ou utilizar agente de IA em equipamentos, redes ou sistemas do Tribunal sem prévia homologação da DTI;
+>
+> II – conceder, direta ou indiretamente, a agente de IA não homologado acesso a contas, credenciais, sistemas, redes, bancos de dados, serviços, arquivos, repositórios, APIs ou quaisquer outros recursos do Tribunal, ainda que o agente seja instalado ou executado em equipamento particular, em serviço de nuvem ou em infraestrutura externa ao Tribunal;
+>
+> III – utilizar agente de IA de modo que possibilite o envio, o compartilhamento, a exposição, a transferência ou o armazenamento não autorizado, para terceiros ou serviços externos, de dados, documentos, informações ou credenciais pertencentes ao Tribunal ou por ele custodiados;
+>
+> IV – inserir em agente de IA, ainda que homologado, dados pessoais sensíveis, informações sigilosas ou credenciais pessoais de acesso, como senhas, tokens e chaves de API;
+>
+> V – utilizar agente de IA para fins pessoais ou alheios às suas atribuições funcionais em equipamentos, redes ou sistemas do Tribunal;
+>
+> VI – contratar, adquirir ou adotar, ainda que em caráter experimental, agente de IA sem prévia aprovação e planejamento técnico da DTI.
+
+§ 1º A vedação do inciso IV do caput não alcança as credenciais técnicas criadas, armazenadas e revogadas exclusivamente pela DTI, sem acesso do usuário, limitadas ao menor conjunto de permissões necessário à tarefa autorizada e vinculadas apenas a ferramentas homologadas.
+
+§ 2º Excepcionalmente, dados pessoais sensíveis ou informações sigilosas poderão ser tratados por agente de IA em projeto aprovado pelo Presidente, após a elaboração do Relatório de Impacto de Proteção de Dados Pessoais – RIPD, de que trata o art. 29 da Resolução TCM nº 1.448/2022, e a implantação dos controles nele previstos.
+
+**Art. 25.** A DTI poderá autorizar o uso de agente de IA, por ferramenta e por finalidade específica, desde que atendidas, cumulativamente, as seguintes condições:
+
+> I – homologação prévia da ferramenta, precedida de análise técnica e de riscos;
+>
+> II – uso obrigatório de autenticação corporativa;
+>
+> III – integração restrita às ferramentas, aos conectores e aos serviços constantes da lista positiva de que trata o art. 23, § 3º;
+>
+> IV – rastreabilidade integral das ações executadas pelo agente, mediante registro automático de operação (logs);
+>
+> V – execução exclusivamente em equipamentos ou ambientes de nuvem gerenciados pelo Tribunal;
+>
+> VI – supervisão humana compatível com o risco, com confirmação prévia do usuário para ações irreversíveis ou que envolvam comunicação com terceiros.
+
+§ 1º A autorização não se estende automaticamente a novos usos, finalidades ou versões da ferramenta.
+
+§ 2º O usuário responde pelas instruções que conceder ao agente de IA e pelas ações por ele executadas em seu nome ou sob seu comando, nos termos do art. 43, e comunicará imediatamente à DTI qualquer suspeita de risco ou incidente de segurança.
+
+§ 3º A DTI monitorará e, sempre que tecnicamente possível, bloqueará o uso de agentes de IA não autorizados, nos termos do art. 21 do Ato nº 353/2025.
+
 **CAPÍTULO VI**
 
 **DA CONTRATAÇÃO DE SOLUÇÕES DE INTELIGÊNCIA ARTIFICIAL**
 
-**Art. 23.** A contratação de soluções de IA pelo Tribunal observará a Lei nº 14.133/2021, a Lei Estadual nº 14.634/2023, a Resolução TCM nº 1.448/2022, o Plano Diretor de Tecnologia da Informação – PDTI e o Plano de Contratações Anual, nos termos da Portaria TCM nº 07/2023, e os respectivos instrumentos preverão, no que couber:
+**Art. 26.** A contratação de soluções de IA pelo Tribunal observará a Lei nº 14.133/2021, a Lei Estadual nº 14.634/2023, a Resolução TCM nº 1.448/2022, o Plano Diretor de Tecnologia da Informação – PDTI e o Plano de Contratações Anual, nos termos da Portaria TCM nº 07/2023, e os respectivos instrumentos preverão, no que couber:
 
 > I – o compromisso da contratada de observar a legislação brasileira, em especial a LGPD, a LAI, a Resolução TCM nº 1.448/2022, a Lei nº 9.279, de 14 de maio de 1996, a Lei nº 9.610, de 19 de fevereiro de 1998, e esta Portaria;
 >
@@ -438,7 +496,7 @@ Parágrafo único. O manual será atualizado periodicamente, em razão da evolu�
 
 **DA TRANSPARÊNCIA E DO CATÁLOGO DE SOLUÇÕES DE INTELIGÊNCIA ARTIFICIAL**
 
-**Art. 24.** As soluções de IA em pesquisa, desenvolvimento, contratação ou uso no Tribunal serão registradas no catálogo de soluções de IA que conterá, no mínimo:
+**Art. 27.** As soluções de IA em pesquisa, desenvolvimento, contratação ou uso no Tribunal serão registradas no catálogo de soluções de IA que conterá, no mínimo:
 
 > I – a finalidade e os objetivos da solução;
 >
@@ -458,13 +516,13 @@ Parágrafo único. O manual será atualizado periodicamente, em razão da evolu�
 
 § 2º O registro de solução contratada ou cedida dispensa o depósito de código-fonte e de bases de dados protegidos por direitos de propriedade intelectual, hipótese em que serão indicados os elementos de que trata o inciso V do caput.
 
-**Art. 25.** O Tribunal publicará, no Portal do Tribunal, a relação das soluções de IA em uso, com descrição em linguagem simples de sua finalidade, de sua classificação de risco e de seu funcionamento.
+**Art. 28.** O Tribunal publicará, no Portal do Tribunal, a relação das soluções de IA em uso, com descrição em linguagem simples de sua finalidade, de sua classificação de risco e de seu funcionamento.
 
 § 1º A relação será revista no mínimo a cada 12 (doze) meses ou sempre que houver alteração significativa, inclusive em caso de suspensão ou de descontinuidade da solução.
 
 § 2º Serão resguardadas, na publicação, as informações sigilosas, as relativas à segurança da informação e as protegidas por direitos de propriedade intelectual.
 
-**Art. 26.** As soluções de IA adotadas pelo Tribunal observarão as regras de governança de dados aplicáveis aos sistemas corporativos, a LGPD, a LAI, a proteção da propriedade intelectual e o resguardo das informações sigilosas.
+**Art. 29.** As soluções de IA adotadas pelo Tribunal observarão as regras de governança de dados aplicáveis aos sistemas corporativos, a LGPD, a LAI, a proteção da propriedade intelectual e o resguardo das informações sigilosas.
 
 § 1º A conformidade com as regras de que trata o caput será assegurada contratualmente, quando for o caso, e verificada por meio de monitoramento contínuo e de auditoria.
 
@@ -474,31 +532,31 @@ Parágrafo único. O manual será atualizado periodicamente, em razão da evolu�
 
 **DA QUALIDADE E DA SEGURANÇA DOS DADOS**
 
-**Art. 27.** Os dados utilizados no desenvolvimento de soluções de IA serão preferencialmente provenientes de fontes públicas ou governamentais, inclusive das bases recebidas dos jurisdicionados por meio dos sistemas do Tribunal, e serão objeto de curadoria de qualidade.
+**Art. 30.** Os dados utilizados no desenvolvimento de soluções de IA serão preferencialmente provenientes de fontes públicas ou governamentais, inclusive das bases recebidas dos jurisdicionados por meio dos sistemas do Tribunal, e serão objeto de curadoria de qualidade.
 
 § 1º A utilização de dados de fontes não governamentais será admitida quando os dados governamentais forem insuficientes ou inadequados à finalidade da solução, mediante verificação prévia de sua qualidade e segurança.
 
 § 2º Serão coletados apenas os dados estritamente necessários à finalidade da solução, vedada a manutenção de conjuntos de dados sem uso ou sem controle de armazenamento.
 
-**Art. 28.** A DTI adotará mecanismos de controle de versões e de registro que impeçam a alteração dos dados recebidos antes de sua utilização no desenvolvimento das soluções de IA e assegurem a sua integridade e rastreabilidade.
+**Art. 31.** A DTI adotará mecanismos de controle de versões e de registro que impeçam a alteração dos dados recebidos antes de sua utilização no desenvolvimento das soluções de IA e assegurem a sua integridade e rastreabilidade.
 
 § 1º Será mantida cópia de cada conjunto de dados utilizado nas versões relevantes dos modelos, armazenada com criptografia e controle de acesso.
 
 § 2º Mostrando-se inviável a manutenção por longo prazo dos conjuntos de dados, em razão de suas dimensões, a DTI poderá propor plano de eliminação, observada a tabela de temporalidade aplicável e assegurada a guarda do conjunto de dados anteriormente utilizado por, no mínimo, 1 (um) ano após a sua obsolescência ou modificação.
 
-**Art. 29.** O armazenamento e a execução das soluções de IA, em centro de processamento de dados próprio, em provedores de serviço de nuvem ou por meio de APIs, garantirão o isolamento dos dados do Tribunal, mediante criptografia e segregação de ambientes.
+**Art. 32.** O armazenamento e a execução das soluções de IA, em centro de processamento de dados próprio, em provedores de serviço de nuvem ou por meio de APIs, garantirão o isolamento dos dados do Tribunal, mediante criptografia e segregação de ambientes.
 
 § 1º Os provedores de serviço de nuvem e de APIs atenderão à legislação brasileira, em especial à LGPD, e adotarão certificações reconhecidas de segurança da informação, criptografia dos dados em trânsito e armazenados e política transparente de retenção, tratamento e descarte de dados.
 
 § 2º É vedado o compartilhamento de dados custodiados pelo Tribunal com soluções de IA que os utilizem para alimentar repositório próprio ou para o treinamento ou a readequação de modelos, salvo se anonimizados na origem.
 
-**Art. 30.** Os ambientes de armazenamento e de execução das soluções de IA observarão a PSI (Ato nº 353/2025) e os padrões consolidados de segurança da informação, mediante:
+**Art. 33.** Os ambientes de armazenamento e de execução das soluções de IA observarão a PSI (Ato nº 353/2025) e os padrões consolidados de segurança da informação, mediante:
 
 > I – auditoria periódica e monitoramento contínuo de sua conformidade;
 >
 > II – controles rigorosos de acesso, criptografia dos dados em repouso e em trânsito e gestão de vulnerabilidades;
 >
-> III – eliminação, ao final do treinamento dos modelos, dos dados pessoais não anonimizados dos repositórios de dados, observado o art. 28;
+> III – eliminação, ao final do treinamento dos modelos, dos dados pessoais não anonimizados dos repositórios de dados, observado o art. 31;
 >
 > IV – manutenção apenas dos dados estritamente necessários ao funcionamento dos modelos;
 >
@@ -508,13 +566,13 @@ Parágrafo único. O manual será atualizado periodicamente, em razão da evolu�
 
 Parágrafo único. Serão adotados como referência, no que couber, a norma ABNT NBR ISO/IEC 42001, a série de normas ABNT NBR ISO/IEC 27000 e os padrões do National Institute of Standards and Technology – NIST, ou os que vierem a sucedê-los.
 
-**Art. 31.** É vedada a utilização de informações sigilosas no treinamento de modelos de IA, salvo prévia anonimização na origem.
+**Art. 34.** É vedada a utilização de informações sigilosas no treinamento de modelos de IA, salvo prévia anonimização na origem.
 
 **CAPÍTULO IX**
 
 **DA SUPERVISÃO HUMANA E DO CONTROLE PELO USUÁRIO**
 
-**Art. 32.** As soluções de IA assegurarão a autonomia dos usuários internos e deverão:
+**Art. 35.** As soluções de IA assegurarão a autonomia dos usuários internos e deverão:
 
 > I – promover o incremento da eficiência, da precisão e da qualidade das atividades, sem limitar a capacidade de atuação dos usuários;
 >
@@ -524,7 +582,7 @@ Parágrafo único. Serão adotados como referência, no que couber, a norma ABNT
 
 § 2º Os sistemas que incorporem soluções de IA exigirão a supervisão humana e permitirão ao usuário competente a modificação de qualquer produto gerado pela IA.
 
-**Art. 33.** Os usuários externos serão informados, de maneira clara, acessível e objetiva, sobre a utilização de soluções de IA nos serviços que lhes forem prestados pelo Tribunal.
+**Art. 36.** Os usuários externos serão informados, de maneira clara, acessível e objetiva, sobre a utilização de soluções de IA nos serviços que lhes forem prestados pelo Tribunal.
 
 § 1º A informação de que trata o caput destacará o caráter auxiliar e não vinculante dos resultados produzidos pela IA, que serão sempre submetidos à análise e à decisão da autoridade competente.
 
@@ -536,17 +594,17 @@ Parágrafo único. Serão adotados como referência, no que couber, a norma ABNT
 
 **DA PESQUISA, DO DESENVOLVIMENTO E DA IMPLANTAÇÃO**
 
-**Art. 34.** As equipes de pesquisa, desenvolvimento e implantação de soluções de IA terão composição interdisciplinar, com profissionais de tecnologia da informação, de controle externo, da área jurídica e de outras áreas cujo conhecimento contribua para a solução, buscando-se, sempre que possível, a diversidade de perfis.
+**Art. 37.** As equipes de pesquisa, desenvolvimento e implantação de soluções de IA terão composição interdisciplinar, com profissionais de tecnologia da informação, de controle externo, da área jurídica e de outras áreas cujo conhecimento contribua para a solução, buscando-se, sempre que possível, a diversidade de perfis.
 
 Parágrafo único. Os estudos, as pesquisas e os treinamentos em IA respeitarão a dignidade das pessoas envolvidas, vedados os testes inseguros, o tratamento de dados pessoais sem base legal e a manipulação de dados que comprometa a imparcialidade dos resultados.
 
-**Art. 35.** Concluída a pesquisa e iniciado o desenvolvimento ou a contratação de solução de IA, a iniciativa será registrada no catálogo de soluções de IA, na forma do art. 24.
+**Art. 38.** Concluída a pesquisa e iniciado o desenvolvimento ou a contratação de solução de IA, a iniciativa será registrada no catálogo de soluções de IA, na forma do art. 27.
 
 § 1º As atividades de que trata o caput serão encerradas quando, mediante manifestação fundamentada, for reconhecida a sua desconformidade com esta Portaria e inviável a sua readequação.
 
 § 2º O desenvolvimento ou a utilização de soluções que empreguem reconhecimento facial ou análise biométrica, ressalvada a mera confirmação da identidade de pessoa natural específica, dependerá de autorização prévia do CGD, mediante a apresentação de plano que comprove a conformidade com os direitos fundamentais, a proteção de dados pessoais e o tratamento de vieses discriminatórios, observada a vedação do art. 9º, inciso V.
 
-**Art. 36.** As soluções de IA poderão utilizar ferramentas de mercado ou de código aberto que:
+**Art. 39.** As soluções de IA poderão utilizar ferramentas de mercado ou de código aberto que:
 
 > I – facilitem a integração e a interoperabilidade com os sistemas do Tribunal e de outros órgãos públicos;
 >
@@ -562,7 +620,7 @@ Parágrafo único. Os estudos, as pesquisas e os treinamentos em IA respeitarão
 
 **DA AUDITORIA, DO MONITORAMENTO, DA PRESTAÇÃO DE CONTAS E DA RESPONSABILIZAÇÃO**
 
-**Art. 37.** A unidade gestora e a DTI prestarão contas das soluções de IA, com a indicação:
+**Art. 40.** A unidade gestora e a DTI prestarão contas das soluções de IA, com a indicação:
 
 > I – dos responsáveis pela execução das ações;
 >
@@ -576,21 +634,21 @@ Parágrafo único. Os estudos, as pesquisas e os treinamentos em IA respeitarão
 
 Parágrafo único. As informações de que trata este artigo serão publicadas no Portal do Tribunal, em linguagem simples, ressalvadas as informações sigilosas, e poderão ser objeto de auditoria pela Controladoria Interna – CI ou de auditoria externa, por determinação do Presidente.
 
-**Art. 38.** O CGD aprovará protocolo de auditoria e de monitoramento das soluções de IA em uso no Tribunal, com a definição da metodologia, da periodicidade mínima das verificações, proporcional à classificação de risco, e dos prazos para a elaboração dos relatórios.
+**Art. 41.** O CGD aprovará protocolo de auditoria e de monitoramento das soluções de IA em uso no Tribunal, com a definição da metodologia, da periodicidade mínima das verificações, proporcional à classificação de risco, e dos prazos para a elaboração dos relatórios.
 
 § 1º O monitoramento consistirá na verificação simplificada e periódica da regularidade do funcionamento da solução e de sua conformidade com esta Portaria.
 
 § 2º Identificadas desconformidades, o CGD fixará prazo para a sua correção, de acordo com a gravidade e o impacto verificados.
 
-§ 3º O monitoramento de que trata este artigo não tem caráter disciplinar, sem prejuízo da apuração de responsabilidades, na forma do art. 40.
+§ 3º O monitoramento de que trata este artigo não tem caráter disciplinar, sem prejuízo da apuração de responsabilidades, na forma do art. 43.
 
-**Art. 39.** Os eventos adversos relacionados ao uso de soluções de IA serão comunicados imediatamente à DTI pelo usuário ou pela unidade gestora que deles tiver conhecimento, nos termos do art. 14 do Ato nº 353/2025.
+**Art. 42.** Os eventos adversos relacionados ao uso de soluções de IA serão comunicados imediatamente à DTI pelo usuário ou pela unidade gestora que deles tiver conhecimento, nos termos do art. 14 do Ato nº 353/2025.
 
 § 1º A DTI encaminhará ao CGD e ao Comitê de Segurança da Informação e Privacidade, no prazo de até 72 (setenta e duas) horas, contado da identificação do evento, relatório com a descrição do incidente, as suas causas e as medidas adotadas.
 
 § 2º O evento adverso que envolva dados pessoais será comunicado imediatamente ao Encarregado pelo tratamento de dados pessoais do Tribunal, para as providências previstas no art. 48 da LGPD e na regulamentação da Autoridade Nacional de Proteção de Dados – ANPD.
 
-**Art. 40.** O descumprimento desta Portaria por servidor constitui infração aos deveres funcionais e ao Código de Ética dos Servidores, em especial ao art. 11, incisos XXI, XXXII e XXXIII, da Resolução TCM nº 1.404/2020, e sujeita o infrator à apuração de responsabilidade administrativa, nos termos da Lei Estadual nº 6.677/1994, sem prejuízo das responsabilidades civil e penal cabíveis.
+**Art. 43.** O descumprimento desta Portaria por servidor constitui infração aos deveres funcionais e ao Código de Ética dos Servidores, em especial ao art. 11, incisos XXI, XXXII e XXXIII, da Resolução TCM nº 1.404/2020, e sujeita o infrator à apuração de responsabilidade administrativa, nos termos da Lei Estadual nº 6.677/1994, sem prejuízo das responsabilidades civil e penal cabíveis.
 
 § 1º Constatado o descumprimento, a DTI comunicará o fato à Presidência, nos termos do art. 44 do Ato nº 353/2025, e poderá suspender cautelarmente o acesso do usuário às ferramentas corporativas de IA, mediante comunicação imediata ao titular da unidade.
 
@@ -598,7 +656,7 @@ Parágrafo único. As informações de que trata este artigo serão publicadas n
 
 § 3º O uso de solução de IA não exclui nem atenua a responsabilidade do usuário pelos atos que praticar e pelos documentos que subscrever.
 
-**Art. 41.** O CGD aprovará relatório anual sobre o uso de IA no Tribunal, que conterá:
+**Art. 44.** O CGD aprovará relatório anual sobre o uso de IA no Tribunal, que conterá:
 
 > I – as metodologias e os critérios utilizados na avaliação das soluções;
 >
@@ -614,7 +672,7 @@ Parágrafo único. O relatório será encaminhado à Presidência e publicado no
 
 **DA CAPACITAÇÃO**
 
-**Art. 42.** A DTI proporá e executará, em articulação com a Escola de Contas e observada a Resolução que regulamenta as atribuições desta, programa permanente de capacitação em IA destinado aos usuários internos, que abordará, no mínimo:
+**Art. 45.** A DTI proporá e executará, em articulação com a Escola de Contas e observada a Resolução que regulamenta as atribuições desta, programa permanente de capacitação em IA destinado aos usuários internos, que abordará, no mínimo:
 
 > I – os fundamentos, as potencialidades e as limitações das soluções de IA;
 >
@@ -626,7 +684,7 @@ Parágrafo único. O relatório será encaminhado à Presidência e publicado no
 >
 > V – as disposições desta Portaria e do manual de que trata o art. 22.
 
-§ 1º A conclusão da capacitação básica constituirá requisito para a habilitação do usuário interno nas ferramentas corporativas de IA generativa e para o uso de ferramentas externas de IA nas atividades do Tribunal, observado o art. 46.
+§ 1º A conclusão da capacitação básica constituirá requisito para a habilitação do usuário interno nas ferramentas corporativas de IA generativa e para o uso de ferramentas externas de IA nas atividades do Tribunal, observado o art. 49.
 
 § 2º Aos Conselheiros, aos Auditores Substitutos de Conselheiro e aos Procuradores do Ministério Público de Contas será facultada a participação nas ações de capacitação de que trata este artigo.
 
@@ -636,13 +694,13 @@ Parágrafo único. O relatório será encaminhado à Presidência e publicado no
 
 **DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS**
 
-**Art. 43.** O Tribunal poderá celebrar acordos de cooperação técnica com outros Tribunais de Contas, com a Associação dos Membros dos Tribunais de Contas do Brasil – ATRICON, com o Instituto Rui Barbosa – IRB, com órgãos e entidades públicas, com instituições de ensino e pesquisa e com organizações da sociedade civil, para o desenvolvimento colaborativo de soluções de IA, observado o disposto nesta Portaria.
+**Art. 46.** O Tribunal poderá celebrar acordos de cooperação técnica com outros Tribunais de Contas, com a Associação dos Membros dos Tribunais de Contas do Brasil – ATRICON, com o Instituto Rui Barbosa – IRB, com órgãos e entidades públicas, com instituições de ensino e pesquisa e com organizações da sociedade civil, para o desenvolvimento colaborativo de soluções de IA, observado o disposto nesta Portaria.
 
 Parágrafo único. Os instrumentos de cooperação especificarão as responsabilidades de cada partícipe quanto à proteção de dados pessoais, à segurança da informação e à confidencialidade das informações compartilhadas.
 
-**Art. 44.** O disposto nesta Portaria não afasta a aplicação das demais normas do ordenamento jurídico, em especial da LGPD, da LAI, da Resolução TCM nº 1.448/2022, da Resolução TCM nº 1.404/2020, da Portaria TCM nº 07/2026 e do Ato nº 353/2025.
+**Art. 47.** O disposto nesta Portaria não afasta a aplicação das demais normas do ordenamento jurídico, em especial da LGPD, da LAI, da Resolução TCM nº 1.448/2022, da Resolução TCM nº 1.404/2020, da Portaria TCM nº 07/2026 e do Ato nº 353/2025.
 
-**Art. 45.** As soluções de IA em desenvolvimento ou em uso na data de publicação desta Portaria serão:
+**Art. 48.** As soluções de IA em desenvolvimento ou em uso na data de publicação desta Portaria serão:
 
 > I – classificadas quanto ao risco e registradas no catálogo de soluções de IA no prazo de 90 (noventa) dias;
 >
@@ -650,21 +708,21 @@ Parágrafo único. Os instrumentos de cooperação especificarão as responsabil
 
 Parágrafo único. Os prazos de que trata este artigo serão contados da data de publicação desta Portaria.
 
-**Art. 46.** A exigência de capacitação prévia de que tratam o art. 20, inciso I, e o art. 42, § 1º, será aplicável a partir de 90 (noventa) dias da disponibilização do curso básico pela DTI, em articulação com a Escola de Contas.
+**Art. 49.** A exigência de capacitação prévia de que tratam o art. 20, inciso I, e o art. 45, § 1º, será aplicável a partir de 90 (noventa) dias da disponibilização do curso básico pela DTI, em articulação com a Escola de Contas.
 
 Parágrafo único. Até o termo do prazo de que trata o caput, o uso de soluções de IA generativa pelos usuários internos dependerá da assinatura de termo de ciência desta Portaria, em modelo disponibilizado pela DTI, sem prejuízo das demais condições do art. 20.
 
-**Art. 47.** A DTI apresentará à Presidência, no prazo de 60 (sessenta) dias, contado da publicação desta Portaria, proposta de portaria de instituição do Comitê de Governança Digital – CGD, com a definição de sua composição, coordenação, periodicidade das reuniões e funcionamento, assegurada a participação de representantes da Presidência, da DTI, da Superintendência de Controle Externo – SCE, da Superintendência de Planejamento e Gestão – SPG e da Assessoria Jurídica – AJU, e do Encarregado pelo tratamento de dados pessoais.
+**Art. 50.** A DTI apresentará à Presidência, no prazo de 60 (sessenta) dias, contado da publicação desta Portaria, proposta de portaria de instituição do Comitê de Governança Digital – CGD, com a definição de sua composição, coordenação, periodicidade das reuniões e funcionamento, assegurada a participação de representantes da Presidência, da DTI, da Superintendência de Controle Externo – SCE, da Superintendência de Planejamento e Gestão – SPG e da Assessoria Jurídica – AJU, e do Encarregado pelo tratamento de dados pessoais.
 
 Parágrafo único. Até a instituição do CGD, as competências a ele atribuídas por esta Portaria serão exercidas pela Presidência, ouvidos a DTI e, nas matérias de segurança da informação e privacidade, o Comitê de Segurança da Informação e Privacidade.
 
-**Art. 48.** Compete à DTI elaborar e propor à Presidência os padrões e os procedimentos técnicos necessários à execução desta Portaria, inclusive o formato do catálogo de soluções de IA e o modelo do termo de ciência de que trata o art. 46, parágrafo único, a serem aprovados por ato do Presidente, ouvido o CGD.
+**Art. 51.** Compete à DTI elaborar e propor à Presidência os padrões e os procedimentos técnicos necessários à execução desta Portaria, inclusive o formato do catálogo de soluções de IA e o modelo do termo de ciência de que trata o art. 49, parágrafo único, a serem aprovados por ato do Presidente, ouvido o CGD.
 
 Parágrafo único. As referências à DTI constantes desta Portaria consideram-se feitas à unidade que vier a sucedê-la nas competências de tecnologia da informação, em caso de alteração da estrutura prevista na Resolução TCM nº 1.393/2019.
 
-**Art. 49.** Os casos omissos serão resolvidos pelo Presidente do Tribunal, ouvido o CGD e, nas matérias de segurança da informação e privacidade, o Comitê de Segurança da Informação e Privacidade, observado o art. 45 do Ato nº 353/2025.
+**Art. 52.** Os casos omissos serão resolvidos pelo Presidente do Tribunal, ouvido o CGD e, nas matérias de segurança da informação e privacidade, o Comitê de Segurança da Informação e Privacidade, observado o art. 45 do Ato nº 353/2025.
 
-**Art. 50.** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial Eletrônico do Tribunal.
+**Art. 53.** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial Eletrônico do Tribunal.
 
 Salvador, \[PREENCHER\] de \[PREENCHER\] de 2026.
 
