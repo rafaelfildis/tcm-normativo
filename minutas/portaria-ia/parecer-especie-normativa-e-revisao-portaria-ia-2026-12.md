@@ -109,7 +109,7 @@ A minuta é tecnicamente sólida. Estrutura-se nos eixos consagrados pela Resolu
 
 **4.3. Lacunas e correções necessárias**
 
-**a) Classificação de riscos (lacuna principal).** A minuta prevê avaliação de impacto algorítmico apenas “quando determinada pelo CGD” e não contém categorias de risco. Isso esvazia o principal instrumento de governança das normas de referência (Res. CNJ nº 615/2025, arts. 10 e 11 e Anexo). O texto revisado institui capítulo próprio, com vedações de risco excessivo, classificação em alto e baixo risco segundo Anexo Único adaptado ao controle externo (perfilamento de gestores, priorização preditiva de fiscalizações, valoração de provas, juízos conclusivos sobre débito e multa, gestão de pessoas e biometria), avaliação de impacto obrigatória para alto risco e vedação de ferramentas externas nessas finalidades.
+**a) Classificação de riscos (lacuna principal).** A minuta prevê avaliação de impacto algorítmico apenas “quando determinada pelo CGD” e não contém categorias de risco. Isso esvazia o principal instrumento de governança das normas de referência (Res. CNJ nº 615/2025, arts. 10 e 11 e Anexo). O texto revisado institui capítulo próprio, com vedações de risco excessivo, classificação em alto e baixo risco no próprio corpo do art. 10, adaptada ao controle externo (perfilamento de gestores, priorização preditiva de fiscalizações, valoração de provas, juízos conclusivos sobre débito e multa, gestão de pessoas e biometria), avaliação de impacto obrigatória para alto risco e vedação de ferramentas externas nessas finalidades.
 
 **b) Vedações expressas.** A minuta não proibia, por exemplo, que solução de IA emitisse juízo conclusivo sobre regularidade de contas ou imputação de débito, nem o ranqueamento de pessoas naturais por atributos de personalidade. As vedações foram incluídas (art. 9º do texto revisado).
 
@@ -168,7 +168,7 @@ Três pontos não foram reproduzidos, por incompatibilidade com o regime do TCM/
 | Art. 2º, § 1º       | Art. 2º, § 1º                           | Fundamenta a exclusão dos membros na reserva de competência do Pleno; inclui art. 57 do RI.                                                                                                                                                                |
 | —                   | Art. 2º, §§ 2º, 3º e 5º                 | Inclui servidores de gabinete e do MPC; disciplina acesso facultativo dos membros; vincula estagiários e terceirizados.                                                                                                                                    |
 | Art. 5º             | Art. 5º                                 | Amplia “usuário interno” e “informação sigilosa”; cria definição de “agente de IA”.                                                                                                                                                                        |
-| —                   | Arts. 9º e 10 e Anexo Único             | Novo capítulo de classificação de riscos e vedações.                                                                                                                                                                                                       |
+| —                   | Arts. 9º e 10                           | Novo capítulo de classificação de riscos e vedações, com as hipóteses de alto e de baixo risco no próprio art. 10.                                                                                                                                         |
 | Arts. 9º e 10       | Arts. 11 e 12                           | CGD por portaria; corrige remissão ao “art. 43”; grupo técnico facultativo.                                                                                                                                                                                |
 | Art. 11             | Art. 13                                 | Inclui homologação de ferramentas externas, extensões e agentes de IA.                                                                                                                                                                                     |
 | Art. 13, II e III   | Art. 15, II e III                       | Escola de Contas e Ouvidoria em regime de articulação, observadas suas Resoluções.                                                                                                                                                                         |
@@ -203,7 +203,7 @@ Pendências de preenchimento: número da Portaria, data, nome do Presidente sign
 
 É o parecer, s.m.j.
 
-Salvador, \[PREENCHER\] de dezembro de 2026.
+Salvador, 13 de dezembro de 2026.
 
 **\[NOME DO SERVIDOR RESPONSÁVEL\]**
 

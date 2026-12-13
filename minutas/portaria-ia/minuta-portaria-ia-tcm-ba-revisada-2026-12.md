@@ -196,11 +196,27 @@ O PRESIDENTE DO TRIBUNAL DE CONTAS DOS MUNICÍPIOS DO ESTADO DA BAHIA, no uso da
 
 § 2º A solução que, ao longo de seu uso, se enquadrar em qualquer das hipóteses deste artigo será imediatamente descontinuada, com o registro, no catálogo de soluções de IA, das razões e das providências adotadas.
 
-**Art. 10.** As soluções de IA serão classificadas como de alto ou de baixo risco, conforme as finalidades e os contextos descritos no Anexo Único desta Portaria.
+**Art. 10.** As soluções de IA serão classificadas como de alto ou de baixo risco, de acordo com a sua finalidade e o contexto de uso.
 
-§ 1º A classificação será realizada pela unidade gestora, com o apoio da DTI, antes do desenvolvimento ou da contratação da solução, e registrada no catálogo de soluções de IA.
+§ 1º Consideram-se de alto risco as soluções de IA desenvolvidas ou utilizadas para desempenhar ou apoiar o usuário nas seguintes atividades:
 
-§ 2º As soluções de alto risco:
+> I – identificação de perfis e de padrões comportamentais de pessoas naturais ou de grupos de pessoas naturais, inclusive gestores, servidores, fornecedores e responsáveis;
+>
+> II – classificação, pontuação ou priorização de jurisdicionados, gestores, fornecedores ou objetos de fiscalização, mediante modelos preditivos, para fins de seleção de fiscalizações, emissão de alertas ou proposição de medidas cautelares;
+>
+> III – valoração de documentos e de elementos de prova, ou formulação de achados de auditoria, quando o resultado puder influir diretamente na responsabilização de agentes;
+>
+> IV – formulação de juízos conclusivos sobre a aplicação de norma jurídica, de precedente ou de enunciado de súmula a fatos concretos, inclusive a quantificação de débito, de dano ao erário ou de multa;
+>
+> V – apoio a decisões relativas à gestão de pessoas do Tribunal, tais como seleção, avaliação de desempenho, progressão, movimentação ou apuração disciplinar de servidores;
+>
+> VI – identificação e autenticação facial ou biométrica para o monitoramento de pessoas naturais, ressalvada a mera confirmação da identidade de pessoa natural específica.
+
+§ 2º Consideram-se de baixo risco as demais soluções de IA, desde que supervisionadas por responsável humano, notadamente as destinadas a tarefas de apoio administrativo e processual, pesquisa de legislação e de jurisprudência, produção de textos de apoio revisados pelo usuário, análises estatísticas sem valoração conclusiva sobre a conduta de pessoas, revisão linguística e formatação, transcrição de áudio e vídeo, anonimização de documentos, apoio ao desenvolvimento de software sem dados reais de produção não anonimizados e atendimento automatizado com base em informações públicas.
+
+§ 3º A classificação será realizada pela unidade gestora, com o apoio da DTI, antes do desenvolvimento ou da contratação da solução, e registrada no catálogo de soluções de IA.
+
+§ 4º As soluções de alto risco:
 
 > I – dependerão de avaliação de impacto algorítmico prévia à sua entrada em produção, na forma do art. 18;
 >
@@ -208,11 +224,11 @@ O PRESIDENTE DO TRIBUNAL DE CONTAS DOS MUNICÍPIOS DO ESTADO DA BAHIA, no uso da
 >
 > III – não poderão ser executadas por meio de ferramentas externas de IA.
 
-§ 3º As soluções de baixo risco serão monitoradas e revisadas periodicamente, para assegurar que permaneçam dentro dos parâmetros de baixo risco.
+§ 5º As soluções de baixo risco serão monitoradas e revisadas periodicamente, para assegurar que permaneçam dentro dos parâmetros de baixo risco.
 
-§ 4º Na dúvida quanto ao enquadramento, a solução será tratada como de alto risco até deliberação do CGD.
+§ 6º Na dúvida quanto ao enquadramento, a solução será tratada como de alto risco até deliberação do CGD.
 
-§ 5º O CGD revisará o Anexo Único no mínimo a cada 12 (doze) meses e proporá à Presidência as alterações necessárias.
+§ 7º O CGD revisará as hipóteses deste artigo no mínimo a cada 12 (doze) meses e proporá à Presidência as alterações necessárias, podendo a DTI detalhar exemplos de enquadramento no manual de que trata o art. 22.
 
 **CAPÍTULO IV**
 
@@ -724,47 +740,8 @@ Parágrafo único. As referências à DTI constantes desta Portaria consideram-s
 
 **Art. 53.** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial Eletrônico do Tribunal.
 
-Gabinete da Presidência do Tribunal de Contas dos Municípios do Estado da Bahia, em \[PREENCHER\] de \[PREENCHER\] de 2026.
+Gabinete da Presidência do Tribunal de Contas dos Municípios do Estado da Bahia, em 13 de dezembro de 2026.
 
 **Cons. NELSON VICENTE PORTELA PELLEGRINO**
 
 Presidente do TCM/BA
-
-**  
-ANEXO ÚNICO**
-
-**CLASSIFICAÇÃO DE RISCOS DAS SOLUÇÕES DE INTELIGÊNCIA ARTIFICIAL**
-
-Consideram-se de alto risco as soluções de IA desenvolvidas ou utilizadas para desempenhar ou apoiar o usuário nas seguintes finalidades e contextos:
-
-> AR1 – identificação de perfis e de padrões comportamentais de pessoas naturais ou de grupos de pessoas naturais, inclusive gestores, servidores, fornecedores e responsáveis, ressalvadas as hipóteses de risco controlado definidas pelo CGD;
->
-> AR2 – classificação, pontuação ou priorização de jurisdicionados, gestores, fornecedores ou objetos de fiscalização, mediante modelos preditivos, para fins de seleção de fiscalizações, emissão de alertas ou proposição de medidas cautelares;
->
-> AR3 – aferição da adequação e valoração de documentos e de elementos de prova, ou formulação de achados de auditoria, quando o resultado puder influir diretamente na responsabilização de agentes;
->
-> AR4 – formulação de juízos conclusivos sobre a aplicação de norma jurídica, de precedente ou de enunciado de súmula a fatos concretos, inclusive a quantificação de débito, de dano ao erário ou de multa;
->
-> AR5 – apoio a decisões relativas à gestão de pessoas do Tribunal, tais como seleção, avaliação de desempenho, progressão, movimentação ou apuração disciplinar de servidores;
->
-> AR6 – identificação e autenticação facial ou biométrica para o monitoramento de pessoas naturais, ressalvada a mera confirmação da identidade de pessoa natural específica.
-
-Consideram-se de baixo risco as soluções de IA desenvolvidas ou utilizadas para desempenhar ou apoiar o usuário nas seguintes finalidades e contextos, desde que supervisionadas por responsável humano:
-
-> BR1 – execução de atos ordinatórios e de tarefas de apoio administrativo e processual, mediante extração, classificação e agrupamento de dados e documentos, enriquecimento de cadastros, sumarização e resumo de documentos;
->
-> BR2 – pesquisa e organização de legislação, de jurisprudência e de doutrina, inclusive a detecção de precedentes e de padrões decisórios do próprio Tribunal, sem substituição da avaliação humana;
->
-> BR3 – produção de textos de apoio, minutas, relatórios e comunicações, desde que a versão final seja revisada e subscrita pelo usuário competente;
->
-> BR4 – análises estatísticas, painéis gerenciais e cruzamento de dados para subsidiar o planejamento, sem valoração conclusiva sobre a conduta de pessoas;
->
-> BR5 – revisão linguística, tradução, formatação e aprimoramento de atividade humana já realizada, sem alteração material de seu resultado, ou realização de tarefa preparatória para atividade classificada como de alto risco;
->
-> BR6 – transcrição de áudio e de vídeo, com revisão final por pessoa responsável;
->
-> BR7 – anonimização e pseudonimização de documentos e de bases de dados;
->
-> BR8 – apoio ao desenvolvimento, à documentação e aos testes de software, em ambiente controlado e sem utilização de dados reais de produção não anonimizados;
->
-> BR9 – atendimento automatizado ao público com base em informações públicas, assegurado o encaminhamento ao atendimento humano.
