@@ -1,0 +1,575 @@
+<!-- Fonte: minuta-portaria-ia-tcm-ba-2026-10-11.docx (convertido automaticamente; consulte o original para formatação, timbre e tabelas) -->
+
+**PORTARIA Nº XXXX/2026**
+
+> Institui a Política de Governança e Uso de Inteligência Artificial no âmbito do Tribunal de Contas dos Municípios do Estado da Bahia.
+
+O PRESIDENTE DO TRIBUNAL DE CONTAS DOS MUNICÍPIOS DO ESTADO DA BAHIA, no uso das atribuições que lhe conferem o art. 41, incisos XXII e XXIII e § 1º, inciso II, do Regimento Interno do Tribunal, aprovado pela Resolução TCM nº 1.392/2019, e o art. 18 do Regimento Interno da Superintendência de Tecnologia da Informação – STI, aprovado pela Resolução TCM nº XXXXXXXXXXXXX,
+
+**CONSIDERANDO** a competência do Tribunal para o exercício do controle externo da gestão dos recursos públicos municipais, nos termos da Constituição do Estado da Bahia e da Lei Complementar Estadual nº 6, de 6 de dezembro de 1991;
+
+**CONSIDERANDO** o acelerado desenvolvimento das tecnologias de inteligência artificial, inclusive de inteligência artificial generativa, e o seu potencial para aprimorar a fiscalização contábil, financeira, orçamentária, operacional e patrimonial dos Municípios e de suas entidades, bem como a gestão administrativa do Tribunal;
+
+**CONSIDERANDO** a necessidade de assegurar que o uso dessas tecnologias observe a supervisão humana, a transparência, a segurança da informação, a proteção de dados pessoais e o resguardo das informações sigilosas tratadas no exercício do controle externo;
+
+**CONSIDERANDO** o disposto na Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), na Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação – LAI), na Lei nº 14.129, de 29 de março de 2021 (Lei do Governo Digital), e na Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos);
+
+**CONSIDERANDO** as boas práticas de governança de inteligência artificial e de segurança da informação, em especial a norma ISO/IEC 42001 e a série de normas ISO/IEC 27000;
+
+**CONSIDERANDO** a atribuição do Comitê de Governança Digital – CGD para estabelecer diretrizes e deliberar sobre as soluções de inteligência artificial do Tribunal, nos termos do art. 13 do Regimento Interno da STI;
+
+**RESOLVE:**
+
+**CAPÍTULO I**
+
+**DAS DISPOSIÇÕES GERAIS**
+
+**Seção I**
+
+**Do Objeto e do Âmbito de Aplicação**
+
+**Art. 1º** Fica instituída a Política de Governança e Uso de Inteligência Artificial no âmbito do Tribunal de Contas dos Municípios do Estado da Bahia – TCM/BA, que estabelece normas para o desenvolvimento, a contratação, a implantação, a governança, a auditoria, o monitoramento e o uso de soluções de inteligência artificial – IA, com o objetivo de promover a inovação e a eficiência no exercício do controle externo e na gestão administrativa do Tribunal, de modo seguro, transparente, isonômico e ético.
+
+**Art. 2º** Esta Portaria aplica-se:
+
+> I – às soluções de IA desenvolvidas, contratadas, adquiridas, recebidas em cessão ou utilizadas pelo Tribunal, inclusive as incorporadas a sistemas corporativos e a ferramentas de uso geral;
+>
+> II – aos usuários internos, no uso dos recursos de tecnologia da informação e comunicação – TIC, dos sistemas e dos dados do Tribunal;
+>
+> III – às empresas contratadas e às instituições parceiras que desenvolvam, forneçam ou operem soluções de IA para o Tribunal, nos termos dos respectivos instrumentos.
+
+§ 1º Em relação aos Conselheiros, aos Auditores Substitutos de Conselheiro e aos Procuradores do Ministério Público de Contas, esta Portaria disciplina as condições de uso dos recursos de TIC, dos sistemas e dos dados do Tribunal, sem prejuízo das garantias e prerrogativas previstas nos arts. 6º, 53 e 59 do Regimento Interno.
+
+§ 2º Esta Portaria não disciplina o conteúdo, a fundamentação ou a forma dos votos, das decisões, dos pareceres e das demais manifestações proferidas no exercício do controle externo, nem altera os direitos e os deveres processuais dos responsáveis e interessados, regidos pela Lei Complementar Estadual nº 6/1991 e pelo Regimento Interno.
+
+**Seção II**
+
+**Dos Fundamentos e dos Princípios**
+
+**Art. 3º** São fundamentos da governança e do uso de soluções de IA no Tribunal:
+
+> I – o respeito aos direitos fundamentais e aos valores democráticos;
+>
+> II – a centralidade da pessoa humana;
+>
+> III – a participação e a supervisão humana em todas as etapas do ciclo de vida das soluções de IA, admitido o seu emprego como ferramenta auxiliar na automação de atividades acessórias ou procedimentais e no suporte à decisão;
+>
+> IV – o desenvolvimento tecnológico e o estímulo à inovação no exercício do controle externo, com ênfase na cooperação com outros Tribunais de Contas e instituições públicas;
+>
+> V – a eficiência, a qualidade e a tempestividade das ações de controle externo;
+>
+> VI – a proteção de dados pessoais, o acesso à informação e o resguardo das informações sigilosas;
+>
+> VII – a curadoria dos dados utilizados no desenvolvimento e no aprimoramento das soluções de IA, com a adoção de fontes seguras, rastreáveis e auditáveis, preferencialmente governamentais;
+>
+> VIII – a segurança da informação e a segurança cibernética;
+>
+> IX – a capacitação contínua dos usuários sobre as aplicações, o funcionamento, as limitações e os riscos das soluções de IA;
+>
+> X – a transparência dos relatórios de avaliação de impacto algorítmico, de auditoria e de monitoramento.
+
+**Art. 4º** O desenvolvimento, a contratação e o uso de soluções de IA no Tribunal observarão os seguintes princípios:
+
+> I – justiça, equidade, inclusão e não discriminação ilícita ou abusiva;
+>
+> II – transparência, explicabilidade, contestabilidade, auditabilidade e confiabilidade;
+>
+> III – segurança jurídica e segurança da informação;
+>
+> IV – devido processo legal, contraditório e ampla defesa nos processos de controle externo;
+>
+> V – prevenção, precaução e controle dos riscos decorrentes do uso intencional ou não intencional das soluções de IA;
+>
+> VI – supervisão humana efetiva, periódica e adequada aos potenciais efeitos e ao nível de automação da solução;
+>
+> VII – economicidade e sustentabilidade financeira das soluções ao longo de todo o seu ciclo de vida;
+>
+> VIII – responsabilização e prestação de contas.
+
+**Seção III**
+
+**Das Definições**
+
+**Art. 5º** Para os fins desta Portaria, consideram-se:
+
+> I – sistema de inteligência artificial – IA: sistema baseado em máquina que, com diferentes níveis de autonomia e para objetivos explícitos ou implícitos, processa dados ou informações fornecidos para gerar resultados prováveis e coerentes de decisão, recomendação ou conteúdo, capazes de influenciar o ambiente virtual ou físico;
+>
+> II – ciclo de vida: série de fases que compreende a concepção, o planejamento, o desenvolvimento, o treinamento, o retreinamento, a testagem, a validação, a implantação, o monitoramento e as modificações de solução de IA, incluídos a sua descontinuidade e o acompanhamento de seus impactos após a implantação;
+>
+> III – inteligência artificial generativa – IA generativa: solução de IA destinada a gerar ou a modificar significativamente, com diferentes níveis de autonomia, textos, imagens, áudios, vídeos ou códigos de programação;
+>
+> IV – modelo de linguagem de larga escala – LLM: modelo de IA generativa treinado com grandes volumes de dados textuais, apto a interpretar comandos e a produzir conteúdo em linguagem natural;
+>
+> V – usuário interno: Conselheiro, Auditor Substituto de Conselheiro, Procurador do Ministério Público de Contas, servidor, estagiário ou colaborador que utilize ou desenvolva solução de IA no exercício de suas atividades no Tribunal;
+>
+> VI – usuário externo: pessoa externa ao Tribunal que interage diretamente com solução de IA disponibilizada pelo Tribunal, incluídos os jurisdicionados, os responsáveis, os interessados, seus procuradores e os cidadãos;
+>
+> VII – unidade gestora da solução: unidade do Tribunal responsável pela definição da finalidade e das regras de negócio, pela validação dos resultados e pelo acompanhamento do uso de solução de IA, cabendo à STI a sua sustentação tecnológica;
+>
+> VIII – ferramenta corporativa de IA: solução de IA desenvolvida, contratada ou habilitada pelo Tribunal e disponibilizada aos usuários internos sob a gestão da STI;
+>
+> IX – ferramenta externa de IA: solução de IA disponível na rede mundial de computadores que não tenha sido desenvolvida, contratada ou habilitada pelo Tribunal;
+>
+> X – informação sigilosa: informação protegida por sigilo legal ou classificada nos termos da LAI, incluídos os dados e as informações obtidos em decorrência das fiscalizações, de que trata o art. 271, § 3º, do Regimento Interno, e as denúncias sob tratamento sigiloso, nos termos do art. 285 do Regimento Interno;
+>
+> XI – avaliação de impacto algorítmico: análise contínua dos impactos de solução de IA sobre os direitos fundamentais, com a identificação de medidas preventivas, mitigadoras de danos e de maximização dos impactos positivos;
+>
+> XII – catálogo de soluções de IA: registro, mantido pela STI, das soluções de IA em pesquisa, desenvolvimento, contratação ou uso no Tribunal;
+>
+> XIII – viés discriminatório ilícito ou abusivo: resultado indevidamente discriminatório que cria, reproduz ou reforça preconceitos ou tendências, derivado ou não dos dados utilizados ou do treinamento do modelo;
+>
+> XIV – privacidade desde a concepção: preservação da privacidade dos dados desde a concepção de qualquer projeto ou serviço de IA e durante todo o seu ciclo de vida, inclusive mediante anonimização e criptografia das informações sigilosas;
+>
+> XV – privacidade por padrão: adoção, como configuração padrão, do mais alto nível de confidencialidade dos dados;
+>
+> XVI – comando (prompt): texto ou instrução, em linguagem natural, utilizado em solução de IA generativa para a execução de tarefa específica;
+>
+> XVII – auditabilidade: capacidade de solução de IA de sujeitar-se à avaliação de seus algoritmos, dados, processos de concepção ou resultados, sempre que tecnicamente possível;
+>
+> XVIII – explicabilidade: compreensão clara, sempre que tecnicamente possível, da forma como os resultados são produzidos pela solução de IA;
+>
+> XIX – contestabilidade: possibilidade de questionamento e de revisão dos resultados gerados pela solução de IA;
+>
+> XX – evento adverso: incidente que resulte em impacto negativo sobre a operação de solução de IA, a segurança dos dados ou a prestação dos serviços do Tribunal.
+
+**CAPÍTULO II**
+
+**DO RESPEITO AOS DIREITOS FUNDAMENTAIS**
+
+**Art. 6º** O desenvolvimento, a implantação e o uso de soluções de IA no Tribunal observarão a compatibilidade dessas soluções com os direitos fundamentais.
+
+§ 1º A verificação de compatibilidade ocorrerá em todas as fases do ciclo de vida da solução, inclusive nas atualizações e nos retreinamentos dos modelos e dos dados.
+
+§ 2º Identificada incompatibilidade, a unidade gestora da solução e a STI adotarão os ajustes necessários e comunicarão o fato ao CGD.
+
+§ 3º Havendo indícios de violação a direitos fundamentais, os interessados poderão solicitar ao CGD, por meio da Ouvidoria, a avaliação da solução e a adoção das medidas cabíveis.
+
+**Art. 7º** Os dados utilizados no desenvolvimento ou no treinamento de modelos de IA serão representativos da realidade dos processos e das atividades do Tribunal e observarão as cautelas necessárias ao resguardo das informações sigilosas e à proteção de dados pessoais, nos termos da LGPD.
+
+§ 1º Os dados serão anonimizados sempre que possível, providência obrigatória para as informações sigilosas.
+
+§ 2º A STI, em articulação com as unidades gestoras, implementará mecanismos de curadoria e de monitoramento dos dados utilizados.
+
+**Art. 8º** Os resultados produzidos por soluções de IA para apoio à instrução processual, às fiscalizações e às deliberações do Tribunal preservarão a igualdade, a impessoalidade e a não discriminação ilícita ou abusiva.
+
+§ 1º Serão adotadas medidas preventivas contra vieses discriminatórios, incluídas a validação contínua das soluções e a auditoria ou o monitoramento de seus resultados ao longo de todo o ciclo de vida.
+
+§ 2º Verificado viés discriminatório ou incompatibilidade da solução com os princípios desta Portaria, serão adotadas as medidas corretivas necessárias, incluídas a suspensão temporária, a correção ou a eliminação do viés.
+
+§ 3º Constatada a impossibilidade de eliminação do viés, a solução será descontinuada, com o registro, no catálogo de soluções de IA, das medidas adotadas e das razões da decisão.
+
+**CAPÍTULO III**
+
+**DA GOVERNANÇA**
+
+**Seção I**
+
+**Das Instâncias de Governança**
+
+**Art. 9º** A governança das soluções de IA do Tribunal será exercida:
+
+> I – pelo Presidente do Tribunal, a quem compete aprovar as normas complementares a esta Portaria, ressalvado o disposto no art. 44, e decidir as matérias que lhe forem submetidas pelo CGD;
+>
+> II – pelo Comitê de Governança Digital – CGD, na forma do art. 13 do Regimento Interno da STI;
+>
+> III – pelo grupo técnico de inteligência artificial, constituído por ato da Presidência, nos termos do art. 41, inciso XXIII, do Regimento Interno;
+>
+> IV – pela STI;
+>
+> V – pelas unidades gestoras das soluções.
+
+**Art. 10.** Compete ao grupo técnico de inteligência artificial, sem prejuízo das competências do CGD:
+
+> I – apoiar as unidades gestoras e a STI na análise das soluções de IA antes de sua entrada em produção;
+>
+> II – analisar as avaliações de impacto algorítmico e os relatórios de auditoria e de monitoramento;
+>
+> III – propor ao CGD o protocolo de auditoria e de monitoramento de que trata o art. 36;
+>
+> IV – acompanhar os eventos adversos e as medidas corretivas adotadas;
+>
+> V – elaborar a proposta do relatório anual de que trata o art. 38;
+>
+> VI – colaborar com a STI na elaboração e na atualização do manual de que trata o art. 20.
+
+Parágrafo único. A composição do grupo técnico de inteligência artificial será definida no ato da Presidência que o constituir.
+
+**Art. 11.** Compete à STI, por meio de suas unidades, na forma de seu Regimento Interno:
+
+> I – manter o catálogo de soluções de IA;
+>
+> II – apoiar as unidades gestoras na realização da avaliação de impacto algorítmico, quando determinada;
+>
+> III – disponibilizar, habilitar e monitorar as ferramentas corporativas de IA;
+>
+> IV – bloquear o acesso, a partir dos recursos de TIC do Tribunal, às ferramentas externas de IA cujo uso tenha sido vedado ou restringido pela Presidência;
+>
+> V – prover ambientes seguros para o armazenamento, o treinamento e a execução das soluções de IA;
+>
+> VI – manter os registros automáticos de operação (logs) das soluções de IA sob sua gestão;
+>
+> VII – elaborar e propor normas, padrões e procedimentos complementares a esta Portaria;
+>
+> VIII – instruir tecnicamente as contratações de soluções de IA, nos termos do art. 21;
+>
+> IX – prestar apoio técnico e administrativo ao grupo técnico de inteligência artificial.
+
+**Art. 12.** Compete à unidade gestora da solução:
+
+> I – definir a finalidade, os requisitos e as regras de negócio da solução;
+>
+> II – realizar, com o apoio da STI, a avaliação de impacto algorítmico, quando determinada pelo CGD;
+>
+> III – validar os resultados produzidos pela solução e assegurar a supervisão humana de seu uso;
+>
+> IV – indicar servidor responsável pelo acompanhamento da solução;
+>
+> V – comunicar à STI, imediatamente, os eventos adversos de que tiver conhecimento;
+>
+> VI – prestar as informações necessárias à prestação de contas de que trata o art. 35.
+
+**Art. 13.** Atuarão em articulação com a STI e com as unidades gestoras:
+
+> I – o Encarregado pelo tratamento de dados pessoais do Tribunal, que se manifestará sobre as soluções de IA que tratem dados pessoais e receberá as comunicações de incidentes de segurança que os envolvam, nos termos da LGPD;
+>
+> II – a Escola de Contas, na promoção das ações de capacitação de que trata o Capítulo XI;
+>
+> III – a Ouvidoria, no recebimento das manifestações dos usuários externos sobre o uso de soluções de IA pelo Tribunal;
+>
+> IV – a unidade responsável pelo controle interno do Tribunal, na avaliação da conformidade e da prestação de contas das soluções de IA.
+
+**Seção II**
+
+**Das Medidas de Governança**
+
+**Art. 14.** A STI e as unidades gestoras adotarão processos internos aptos a garantir a segurança e a governança das soluções de IA, que incluirão, no mínimo:
+
+> I – a divulgação de informações sobre as finalidades, os dados utilizados e os mecanismos de supervisão das soluções;
+>
+> II – a prevenção e a mitigação de vieses discriminatórios ilícitos ou abusivos, mediante monitoramento contínuo, análise de resultados e correção de desvios;
+>
+> III – a gestão das soluções como produtos, com fases de definição de requisitos, desenvolvimento, testes, implantação, suporte e melhoria contínua;
+>
+> IV – a priorização de soluções interoperáveis, que possam ser compartilhadas e integradas com outros Tribunais de Contas e órgãos públicos, inclusive mediante interfaces de programação de aplicações – APIs;
+>
+> V – a adoção de soluções de código aberto ou comerciais que permitam a adaptação ao contexto do Tribunal, observados os requisitos de segurança, transparência e proteção de dados pessoais;
+>
+> VI – a prevenção da dependência tecnológica em relação a fornecedores específicos.
+
+**Art. 15.** Antes de sua entrada em produção, as soluções de IA adotarão, no que couber, as seguintes medidas:
+
+> I – utilização, sempre que tecnicamente possível, de dados de treinamento, validação e teste adequados, representativos e equilibrados em relação ao contexto em que a solução será utilizada;
+>
+> II – registro das fontes automatizadas e do grau de supervisão humana que tenham contribuído para os resultados apresentados;
+>
+> III – indicação clara, em linguagem simples, dos objetivos e dos resultados pretendidos com o uso da solução;
+>
+> IV – documentação, em linguagem simples, do funcionamento da solução e das decisões envolvidas em sua construção, atualizada a cada evolução relevante;
+>
+> V – registro automático da operação da solução (logs), sempre que tecnicamente possível, para permitir a avaliação periódica de sua acurácia e robustez, a apuração de resultados discriminatórios e a identificação de uso malicioso ou indevido;
+>
+> VI – medidas para mitigar e prevenir vieses discriminatórios;
+>
+> VII – medidas que viabilizem a explicabilidade dos resultados, sempre que tecnicamente possível, respeitados os direitos de propriedade intelectual e os sigilos industrial e comercial.
+
+**Art. 16.** O CGD poderá determinar, de ofício ou mediante provocação, a realização de avaliação de impacto algorítmico de solução de IA, quando a medida se mostrar proporcional aos potenciais efeitos da solução sobre os direitos fundamentais.
+
+§ 1º A avaliação de impacto algorítmico será promovida pela unidade gestora, com o apoio da STI, e consistirá em processo contínuo, executado conforme diretrizes aprovadas pelo CGD, que compreenderá auditorias, monitoramento, revisões periódicas e a adoção de ações corretivas.
+
+§ 2º O sumário das conclusões da avaliação de impacto algorítmico, incluídas as ações corretivas adotadas, será publicado no Portal do Tribunal, em linguagem simples, ressalvadas as informações sigilosas e as protegidas por direitos de propriedade intelectual.
+
+**CAPÍTULO IV**
+
+**DO USO DE INTELIGÊNCIA ARTIFICIAL GENERATIVA**
+
+**Art. 17.** Os usuários internos poderão utilizar soluções de IA generativa, inclusive LLMs, como ferramentas de apoio à gestão, à instrução processual, às fiscalizações e à elaboração de documentos, observados a Política de Segurança da Informação – PSI e o disposto nesta Portaria.
+
+§ 1º O uso de que trata o caput ocorrerá preferencialmente por meio de ferramentas corporativas de IA.
+
+§ 2º É admitido o uso de ferramentas externas de IA, observadas as condições do art. 18 e as restrições ou vedações estabelecidas pela Presidência.
+
+**Art. 18.** O uso de soluções de IA generativa nas atividades do Tribunal observará as seguintes condições:
+
+> I – realização prévia, pelo usuário, de capacitação sobre boas práticas, limitações, riscos e uso ético, responsável e eficiente dessas soluções, na forma do art. 39;
+>
+> II – utilização em caráter auxiliar e complementar, vedado o seu emprego como instrumento autônomo de decisão;
+>
+> III – conferência, pelo usuário, da exatidão das informações, dos dados, das referências normativas e jurisprudenciais e das citações produzidas pela solução antes de sua utilização;
+>
+> IV – vedação de inserção de informações sigilosas e de dados pessoais em ferramentas externas de IA, salvo quando anonimizados na origem ou quando adotados mecanismos técnicos, aprovados pela STI, que assegurem a sua proteção;
+>
+> V – desativação, nas ferramentas externas de IA, das opções que permitam ao fornecedor utilizar os comandos e os conteúdos inseridos para o treinamento de modelos, quando disponíveis.
+
+§ 1º O usuário que subscrever documento elaborado com o apoio de solução de IA permanece integralmente responsável pelo seu conteúdo.
+
+§ 2º A menção ao emprego de IA generativa no corpo do documento é facultativa, a critério do signatário, sem prejuízo do registro de que trata o art. 19.
+
+§ 3º Os titulares das unidades informarão à STI, na forma do manual de que trata o art. 20, as ferramentas externas de IA utilizadas por suas equipes nas atividades do Tribunal.
+
+**Art. 19.** Os sistemas corporativos que incorporem soluções de IA, inclusive o sistema de processo eletrônico, observados os critérios de padronização de que trata o art. 139 do Regimento Interno:
+
+> I – registrarão automaticamente a utilização de IA na produção de documentos e de atos, por meio de rótulos de identificação compreensíveis, para fins estatísticos, de monitoramento e de auditoria;
+>
+> II – indicarão, em área de fácil acesso, as soluções de IA em uso, as suas versões e a data da última atualização dessas informações.
+
+Parágrafo único. As informações de que trata o inciso II do caput serão revistas no mínimo a cada 12 (doze) meses ou sempre que houver alteração significativa nas soluções ou em suas versões.
+
+**Art. 20.** A STI, com a colaboração do grupo técnico de inteligência artificial, elaborará manual de boas práticas de uso de IA generativa, em linguagem simples, a ser aprovado pelo Presidente, ouvido o CGD, que abordará, entre outros aspectos:
+
+> I – as potencialidades e as limitações das ferramentas;
+>
+> II – as configurações recomendadas e os casos de uso adequados e vedados;
+>
+> III – os cuidados com as informações sigilosas e os dados pessoais;
+>
+> IV – as orientações para a interpretação crítica dos resultados e para a correção de erros e inconsistências.
+
+Parágrafo único. O manual será atualizado periodicamente, em razão da evolução das tecnologias e das experiências de uso no Tribunal.
+
+**CAPÍTULO V**
+
+**DA CONTRATAÇÃO DE SOLUÇÕES DE INTELIGÊNCIA ARTIFICIAL**
+
+**Art. 21.** A contratação de soluções de IA pelo Tribunal observará a Lei nº 14.133/2021, o Plano Diretor de Tecnologia da Informação – PDTI, o plano anual de contratações e o art. 17 do Regimento Interno da STI, e os respectivos instrumentos preverão, no que couber:
+
+> I – o compromisso da contratada de observar a legislação brasileira, em especial a LGPD, a LAI, a Lei nº 9.279, de 14 de maio de 1996, a Lei nº 9.610, de 19 de fevereiro de 1998, e esta Portaria;
+>
+> II – a vedação de tratamento, uso ou compartilhamento dos dados fornecidos pelo Tribunal e dos dados deles inferidos para treinamento ou aperfeiçoamento de modelos ou para quaisquer outras finalidades não expressamente autorizadas;
+>
+> III – o dever de sigilo sobre as informações compartilhadas e a comprovação da adoção de normas de segurança compatíveis com o estado da arte, admitida a exigência de auditoria externa ou de relatórios periódicos;
+>
+> IV – a adoção de mecanismos de privacidade desde a concepção e de privacidade por padrão, inclusive a possibilidade de não armazenamento ou de eliminação do histórico de comandos;
+>
+> V – a disponibilização de documentação técnica atualizada da solução;
+>
+> VI – o isolamento dos dados do Tribunal, a criptografia dos dados em trânsito e armazenados e a transparência da política de retenção, tratamento e descarte de dados;
+>
+> VII – a obrigação de cumprimento da legislação e das decisões judiciais brasileiras, com previsão expressa de rescisão contratual e de aplicação de penalidades em caso de descumprimento;
+>
+> VIII – a portabilidade dos dados e a transição contratual ao término da vigência, de modo a evitar a dependência tecnológica;
+>
+> IX – a capacitação dos usuários, quando necessária ao uso adequado da solução.
+
+§ 1º O estudo técnico preliminar considerará os aspectos financeiros e orçamentários da solução em todo o seu ciclo de vida, notadamente no desenvolvimento, na implantação, na operação e na manutenção.
+
+§ 2º A gestão e a fiscalização dos contratos de soluções de IA serão exercidas por servidores formalmente designados, nos termos dos arts. 7º e 117 da Lei nº 14.133/2021.
+
+**CAPÍTULO VI**
+
+**DA TRANSPARÊNCIA E DO CATÁLOGO DE SOLUÇÕES DE INTELIGÊNCIA ARTIFICIAL**
+
+**Art. 22.** As soluções de IA em pesquisa, desenvolvimento, contratação ou uso no Tribunal serão registradas no catálogo de soluções de IA que conterá, no mínimo:
+
+> I – a finalidade e os objetivos da solução;
+>
+> II – a unidade gestora e o servidor responsável;
+>
+> III – a origem da solução, se desenvolvida internamente, contratada, cedida ou desenvolvida em cooperação;
+>
+> IV – os sistemas, os modelos, as bases de dados e os fornecedores utilizados, com as respectivas versões;
+>
+> V – as datas de início da utilização e da última atualização do registro;
+>
+> VI – a situação da solução, se em pesquisa, em desenvolvimento, em produção, suspensa ou descontinuada.
+
+§ 1º As soluções serão registradas antes do início de seu desenvolvimento ou de sua contratação, com atualização obrigatória a cada nova fase ou versão relevante.
+
+§ 2º O registro de solução contratada ou cedida dispensa o depósito de código-fonte e de bases de dados protegidos por direitos de propriedade intelectual, hipótese em que serão indicados os elementos de que trata o inciso IV do caput.
+
+**Art. 23.** O Tribunal publicará, no Portal do Tribunal, a relação das soluções de IA em uso, com descrição em linguagem simples de sua finalidade e de seu funcionamento.
+
+§ 1º A relação será revista no mínimo a cada 12 (doze) meses ou sempre que houver alteração significativa, inclusive em caso de suspensão ou de descontinuidade da solução.
+
+§ 2º Serão resguardadas, na publicação, as informações sigilosas, as relativas à segurança da informação e as protegidas por direitos de propriedade intelectual.
+
+**Art. 24.** As soluções de IA adotadas pelo Tribunal observarão as regras de governança de dados aplicáveis aos sistemas corporativos, a LGPD, a LAI, a proteção da propriedade intelectual e o resguardo das informações sigilosas.
+
+§ 1º A conformidade com as regras de que trata o caput será assegurada contratualmente, quando for o caso, e verificada por meio de monitoramento contínuo e de auditoria.
+
+§ 2º As soluções adotadas possuirão mecanismos de explicabilidade, sempre que tecnicamente possível, de modo que suas operações sejam compreensíveis e auditáveis pelos usuários internos.
+
+**CAPÍTULO VII**
+
+**DA QUALIDADE E DA SEGURANÇA DOS DADOS**
+
+**Art. 25.** Os dados utilizados no desenvolvimento de soluções de IA serão preferencialmente provenientes de fontes públicas ou governamentais, inclusive das bases recebidas dos jurisdicionados por meio dos sistemas do Tribunal, e serão objeto de curadoria de qualidade.
+
+§ 1º A utilização de dados de fontes não governamentais será admitida quando os dados governamentais forem insuficientes ou inadequados à finalidade da solução, mediante verificação prévia de sua qualidade e segurança.
+
+§ 2º Serão coletados apenas os dados estritamente necessários à finalidade da solução, vedada a manutenção de conjuntos de dados sem uso ou sem controle de armazenamento.
+
+**Art. 26.** A STI adotará mecanismos de controle de versões e de registro que impeçam a alteração dos dados recebidos antes de sua utilização no desenvolvimento das soluções de IA e assegurem a sua integridade e rastreabilidade.
+
+§ 1º Será mantida cópia de cada conjunto de dados utilizado nas versões relevantes dos modelos, armazenada com criptografia e controle de acesso.
+
+§ 2º Mostrando-se inviável a manutenção por longo prazo dos conjuntos de dados, em razão de suas dimensões, a STI poderá propor plano de eliminação, observada a tabela de temporalidade aplicável e assegurada a guarda do conjunto de dados anteriormente utilizado por, no mínimo, 1 (um) ano após a sua obsolescência ou modificação.
+
+**Art. 27.** O armazenamento e a execução das soluções de IA, em centro de processamento de dados próprio, em provedores de serviço de nuvem ou por meio de APIs, garantirão o isolamento dos dados do Tribunal, mediante criptografia e segregação de ambientes.
+
+§ 1º Os provedores de serviço de nuvem e de APIs atenderão à legislação brasileira, em especial à LGPD, e adotarão certificações reconhecidas de segurança da informação, criptografia dos dados em trânsito e armazenados e política transparente de retenção, tratamento e descarte de dados.
+
+§ 2º É vedado o compartilhamento de dados custodiados pelo Tribunal com soluções de IA que os utilizem para alimentar repositório próprio ou para o treinamento ou a readequação de modelos, salvo se anonimizados na origem.
+
+**Art. 28.** Os ambientes de armazenamento e de execução das soluções de IA observarão a PSI e os padrões consolidados de segurança da informação, mediante:
+
+> I – auditoria periódica e monitoramento contínuo de sua conformidade;
+>
+> II – controles rigorosos de acesso, criptografia dos dados em repouso e em trânsito e gestão de vulnerabilidades;
+>
+> III – eliminação, ao final do treinamento dos modelos, dos dados pessoais não anonimizados dos repositórios de dados, observado o art. 26;
+>
+> IV – manutenção apenas dos dados estritamente necessários ao funcionamento dos modelos;
+>
+> V – remoção dos modelos obsoletos ou sem utilidade;
+>
+> VI – capacitação contínua das equipes em segurança da informação, proteção de dados pessoais e privacidade.
+
+Parágrafo único. Serão adotados como referência, no que couber, a norma ISO/IEC 42001, a série de normas ISO/IEC 27000 e os padrões do National Institute of Standards and Technology – NIST, ou os que vierem a sucedê-los.
+
+**Art. 29.** É vedada a utilização de informações sigilosas no treinamento de modelos de IA, salvo prévia anonimização na origem.
+
+**CAPÍTULO VIII**
+
+**DA SUPERVISÃO HUMANA E DO CONTROLE PELO USUÁRIO**
+
+**Art. 30.** As soluções de IA assegurarão a autonomia dos usuários internos e deverão:
+
+> I – promover o incremento da eficiência, da precisão e da qualidade das atividades, sem limitar a capacidade de atuação dos usuários;
+>
+> II – possibilitar a revisão detalhada do conteúdo gerado e dos dados utilizados em sua elaboração, sem vinculação ao resultado apresentado e com a possibilidade de correções e ajustes.
+
+§ 1º As soluções de IA não restringirão nem substituirão a autoridade final dos usuários internos competentes.
+
+§ 2º Os sistemas que incorporem soluções de IA exigirão a supervisão humana e permitirão ao usuário competente a modificação de qualquer produto gerado pela IA.
+
+**Art. 31.** Os usuários externos serão informados, de maneira clara, acessível e objetiva, sobre a utilização de soluções de IA nos serviços que lhes forem prestados pelo Tribunal.
+
+§ 1º A informação de que trata o caput destacará o caráter auxiliar e não vinculante dos resultados produzidos pela IA, que serão sempre submetidos à análise e à decisão da autoridade competente.
+
+§ 2º A comunicação será realizada por meio de avisos nos sistemas e no Portal do Tribunal, de materiais informativos e de guias explicativos.
+
+§ 3º As soluções de IA que interajam diretamente com usuários externos, como os assistentes virtuais, informarão que se trata de atendimento automatizado e indicarão o canal de atendimento humano.
+
+**CAPÍTULO IX**
+
+**DA PESQUISA, DO DESENVOLVIMENTO E DA IMPLANTAÇÃO**
+
+**Art. 32.** As equipes de pesquisa, desenvolvimento e implantação de soluções de IA terão composição interdisciplinar, com profissionais de tecnologia da informação, de controle externo, da área jurídica e de outras áreas cujo conhecimento contribua para a solução, buscando-se, sempre que possível, a diversidade de perfis.
+
+Parágrafo único. Os estudos, as pesquisas e os treinamentos em IA respeitarão a dignidade das pessoas envolvidas, vedados os testes inseguros, o tratamento de dados pessoais sem base legal e a manipulação de dados que comprometa a imparcialidade dos resultados.
+
+**Art. 33.** Concluída a pesquisa e iniciado o desenvolvimento ou a contratação de solução de IA, a iniciativa será registrada no catálogo de soluções de IA, na forma do art. 22.
+
+§ 1º As atividades de que trata o caput serão encerradas quando, mediante manifestação fundamentada, for reconhecida a sua desconformidade com esta Portaria e inviável a sua readequação.
+
+§ 2º O desenvolvimento ou a utilização de soluções que empreguem reconhecimento facial ou análise biométrica dependerá de autorização prévia do CGD, mediante a apresentação de plano que comprove a conformidade com os direitos fundamentais, a proteção de dados pessoais e o tratamento de vieses discriminatórios.
+
+**Art. 34.** As soluções de IA poderão utilizar ferramentas de mercado ou de código aberto que:
+
+> I – facilitem a integração e a interoperabilidade com os sistemas do Tribunal e de outros órgãos públicos;
+>
+> II – possibilitem o desenvolvimento colaborativo com outros Tribunais de Contas e instituições públicas;
+>
+> III – permitam a auditoria, o monitoramento e a revisão dos processos e dos algoritmos utilizados;
+>
+> IV – assegurem a proteção e a segurança dos dados custodiados pelo Tribunal;
+>
+> V – evitem a dependência tecnológica.
+
+**CAPÍTULO X**
+
+**DA AUDITORIA, DO MONITORAMENTO E DA PRESTAÇÃO DE CONTAS**
+
+**Art. 35.** A unidade gestora e a STI prestarão contas das soluções de IA, com a indicação:
+
+> I – dos responsáveis pela execução das ações;
+>
+> II – dos custos de pesquisa, desenvolvimento, contratação, implantação, comunicação e capacitação;
+>
+> III – das ações de cooperação com outros órgãos, instituições ou entidades;
+>
+> IV – dos resultados pretendidos e dos efetivamente alcançados;
+>
+> V – da natureza do serviço oferecido, das técnicas utilizadas, do desempenho da solução e dos riscos de erro.
+
+Parágrafo único. As informações de que trata este artigo serão publicadas no Portal do Tribunal, em linguagem simples, ressalvadas as informações sigilosas, e poderão ser objeto de auditoria pela unidade responsável pelo controle interno do Tribunal ou de auditoria externa, por determinação do Presidente.
+
+**Art. 36.** O CGD aprovará protocolo de auditoria e de monitoramento das soluções de IA em uso no Tribunal, com a definição da metodologia, da periodicidade mínima das verificações e dos prazos para a elaboração dos relatórios.
+
+§ 1º O monitoramento consistirá na verificação simplificada e periódica da regularidade do funcionamento da solução e de sua conformidade com esta Portaria.
+
+§ 2º Identificadas desconformidades, o CGD fixará prazo para a sua correção, de acordo com a gravidade e o impacto verificados.
+
+§ 3º O monitoramento de que trata este Capítulo não tem caráter disciplinar, sem prejuízo da apuração de responsabilidades, na forma da legislação aplicável.
+
+**Art. 37.** Os eventos adversos relacionados ao uso de soluções de IA serão comunicados imediatamente à STI pelo usuário ou pela unidade gestora que deles tiver conhecimento.
+
+§ 1º A STI encaminhará ao CGD, no prazo de até 72 (setenta e duas) horas, contado da identificação do evento, relatório com a descrição do incidente, as suas causas e as medidas adotadas.
+
+§ 2º O evento adverso que envolva dados pessoais será comunicado imediatamente ao Encarregado pelo tratamento de dados pessoais do Tribunal, para as providências previstas no art. 48 da LGPD.
+
+**Art. 38.** O CGD aprovará relatório anual sobre o uso de IA no Tribunal, que conterá:
+
+> I – as metodologias e os critérios utilizados na avaliação das soluções;
+>
+> II – os resultados das auditorias, dos monitoramentos e das avaliações de impacto algorítmico realizados;
+>
+> III – as recomendações para a correção de falhas e o aperfeiçoamento das soluções;
+>
+> IV – o panorama da utilização de IA, generativa ou não, no Tribunal.
+
+Parágrafo único. O relatório será encaminhado à Presidência e publicado no Portal do Tribunal, em formato acessível, ressalvadas as informações sigilosas.
+
+**CAPÍTULO XI**
+
+**DA CAPACITAÇÃO**
+
+**Art. 39.** A Escola de Contas, em articulação com a STI, promoverá programa permanente de capacitação em IA destinado aos usuários internos, que abordará, no mínimo:
+
+> I – os fundamentos, as potencialidades e as limitações das soluções de IA;
+>
+> II – os riscos da automação, os vieses algorítmicos e a análise crítica dos resultados;
+>
+> III – o uso ético, seguro e responsável de IA generativa;
+>
+> IV – a proteção de dados pessoais e o resguardo das informações sigilosas;
+>
+> V – as disposições desta Portaria e do manual de que trata o art. 20.
+
+§ 1º A conclusão da capacitação básica constituirá requisito para a habilitação do usuário interno nas ferramentas corporativas de IA generativa e para o uso de ferramentas externas de IA nas atividades do Tribunal, ressalvado o disposto no § 2º.
+
+§ 2º Aos Conselheiros, aos Auditores Substitutos de Conselheiro e aos Procuradores do Ministério Público de Contas, a capacitação será ofertada sem caráter obrigatório, não se lhes aplicando o requisito de que trata o § 1º.
+
+§ 3º As ações de capacitação serão ofertadas em formatos adequados aos diferentes perfis de usuários e atualizadas conforme a evolução das tecnologias.
+
+**CAPÍTULO XII**
+
+**DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS**
+
+**Art. 40.** O Tribunal poderá celebrar acordos de cooperação técnica com outros Tribunais de Contas, com a Associação dos Membros dos Tribunais de Contas do Brasil – ATRICON, com o Instituto Rui Barbosa – IRB, com órgãos e entidades públicas, com instituições de ensino e pesquisa e com organizações da sociedade civil, para o desenvolvimento colaborativo de soluções de IA, observado o disposto nesta Portaria.
+
+Parágrafo único. Os instrumentos de cooperação especificarão as responsabilidades de cada partícipe quanto à proteção de dados pessoais, à segurança da informação e à confidencialidade das informações compartilhadas.
+
+**Art. 41.** O disposto nesta Portaria não afasta a aplicação das demais normas do ordenamento jurídico, em especial da LGPD, da LAI e das normas internas de segurança da informação.
+
+**Art. 42.** As soluções de IA em desenvolvimento ou em uso na data de publicação desta Portaria serão:
+
+> I – registradas no catálogo de soluções de IA no prazo de 90 (noventa) dias;
+>
+> II – adequadas às disposições desta Portaria no prazo de 12 (doze) meses.
+
+Parágrafo único. Os prazos de que trata este artigo serão contados da data de publicação desta Portaria.
+
+**Art. 43.** Até a instituição do CGD, as competências a ele atribuídas por esta Portaria serão exercidas pela Presidência, nos termos do art. 13, § 4º, do Regimento Interno da STI.
+
+**Art. 44.** Fica delegada ao Superintendente de Tecnologia da Informação, nos termos do art. 41, incisos XXI e LV, do Regimento Interno, a edição de normas complementares de natureza técnica e procedimental necessárias à execução desta Portaria, inclusive o formato do catálogo de soluções de IA.
+
+**Art. 45.** Os casos omissos serão resolvidos pelo Presidente do Tribunal, ouvido o CGD.
+
+**Art. 46.** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial Eletrônico do Tribunal.
+
+Salvador, \[PREENCHER\] de \[PREENCHER\] de 2026.
+
+**Conselheiro \[PREENCHER: nome\]**
+
+Presidente
