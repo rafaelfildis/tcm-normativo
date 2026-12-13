@@ -724,11 +724,11 @@ Parágrafo único. As referências à DTI constantes desta Portaria consideram-s
 
 **Art. 53.** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial Eletrônico do Tribunal.
 
-Salvador, \[PREENCHER\] de \[PREENCHER\] de 2026.
+Gabinete da Presidência do Tribunal de Contas dos Municípios do Estado da Bahia, em \[PREENCHER\] de \[PREENCHER\] de 2026.
 
-**Conselheiro \[PREENCHER: nome\]**
+**Cons. FRANCISCO DE SOUZA ANDRADE NETTO**
 
-Presidente
+Presidente do TCM/BA
 
 **  
 ANEXO ÚNICO**
